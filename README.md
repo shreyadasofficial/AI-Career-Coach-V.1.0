@@ -21,6 +21,3 @@ Download and install AI Career Coach on your Android device.
 ### 🛠️ Platform
 - Web Application
 - Android Application
-
-### © Copyright
-AI Career Coach – 2026
